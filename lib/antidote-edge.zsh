@@ -10,7 +10,7 @@ zsh_plugins=${ZDOTDIR:-$HOME}/.zsh_plugins
 export ANTIDOTE_HOME=${ANTIDOTE_HOME:-${XDG_DATA_HOME:-$HOME/.local/share}/antidote}
 
 # Lazy-load antidote from its functions directory.
-fpath=($HOME/Projects/mattmc3/antidote/functions $fpath)
+fpath=($HOME/devroot/projects/mattmc3/antidote/functions $fpath)
 autoload -Uz antidote
 
 # Generate a new static file whenever .zsh_plugins.txt is updated, or when the

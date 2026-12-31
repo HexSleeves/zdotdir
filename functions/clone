@@ -24,7 +24,7 @@ fi
 local giturl
 giturl=$(git config --get zsh-clone.url)
 giturl=${giturl:-github.com}
-local dest=${XDG_PROJECTS_HOME:-~/Projects}/$user/$repo
+local dest=${XDG_PROJECTS_HOME:-~/devroot/projects}/$user/$repo
 
 if [[ ! -d $dest ]]; then
   git clone --recurse-submodules "git@${giturl}:${user}/${repo}.git" "$dest"

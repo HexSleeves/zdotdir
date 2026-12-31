@@ -8,7 +8,7 @@ mattmc3/starship-ftl conditional:is-ps1-visible post:'ftl-prompt $zsh_theme; is-
 romkatv/zsh-bench kind:path
 
 # Better Zsh defaults
-#$HOME/Projects/mattmc3/z1
+#$HOME/devroot/projects/mattmc3/z1
 #mattmc3/zephyr
 mattmc3/z1
 mattmc3/use-xdg-basedirs
